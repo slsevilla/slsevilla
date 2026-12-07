@@ -24,7 +24,7 @@
                     <rect mask="url(#languages-bar)" x="0" y="0" width="411.5599009344736" height="8" fill="#DA5B0B"/>
                     <rect mask="url(#languages-bar)" x="411.5599009344736" y="0" width="21.537263707357166" height="8" fill="#198CE7"/>
                     <rect mask="url(#languages-bar)" x="433.0971646418308" y="0" width="8.263853264090669" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="441.3610179059214" y="0" width="7.39864645933185" height="8" fill="#3ac486"/>
+                    <rect mask="url(#languages-bar)" x="441.3610179059214" y="0" width="7.39864645933185" height="8" fill="#0DC09D"/>
                     <rect mask="url(#languages-bar)" x="448.7596643652533" y="0" width="7.178278970733339" height="8" fill="#0298c3"/>
                     <rect mask="url(#languages-bar)" x="455.93794333598663" y="0" width="3.148857268460159" height="8" fill="#4298b8"/>
                     <rect mask="url(#languages-bar)" x="459.08680060444675" y="0" width="0.702394204290325" height="8" fill="#89e051"/>
@@ -97,7 +97,7 @@
                         <div class="field language details">
                             <div class="field">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                    <path fill="#3ac486" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
+                                    <path fill="#0DC09D" fill-rule="evenodd" d="M8 4a4 4 0 100 8 4 4 0 000-8z"/>
                                 </svg>
                                 Nextflow
                             </div>
